@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Denuncia(PP)</title>
+    <link rel="stylesheet" href="CSS/Denuncia_PP.css">
+</head>
+
+<body>
+    <div class="principal">
+        <!--Cabeçalho-->
+        <header class="cabeca">
+
+            <div class="dados">
+                <img src="Imagens/341035.jpg" alt="">
+                <h1>Policia <br>
+                    <p>24h Protegendo a comunidade</p>
+                </h1>
+
+            </div>
+            <div class="menu">
+                <nav>
+                    <a href="index_inicial.html">Inicio</a>
+                    <a href="Pagina_de_denuncia.html">Denuncia</a>
+                    <a href="Pedido de PP.html">Pedido de posto policial</a>
+                    <a href="Pedido_patrulha.html">Pedido de Patrulha</a>
+                    <a href="Sobre_nos.html">Sobre Nos</a>
+                    <a href="Pagina_de_login.html">Sair</a>
+                </nav>
+            </div>
+        </header>
+        <main class="corpo">
+            <div class="formulario">
+
+                <form id="Form">
+
+                    <h3>Denuncia(PP)</h3> <br><br>
+                    <select class="abu" id="tipo">
+                        
+                        <option value="violencia domestica">violencia domestica</option>
+                        <option value="exploraçao sexual">exploraçao sexual</option>
+                        <option value="maus tratos">maus tratos</option>
+                        <option value="trabalho infantil">trabalho infantil</option>
+                        <option value="rapto de menores">rapto de menores</option>
+                        <option value="sequestro">sequestro</option>
+                        <option value="trafico de pessoas">trafico de pessoas</option>
+                        <option value="exploraçao humana">exploraçao humana</option>
+                        <option value="violencia contra mulheres">violencia contra mulheres</option>
+                        <option value="outro">Outro</option><br>
+                    </select>
+                    <br><br>
+                    <label>Denunciar de forma anonima</label><br>
+
+
+                    <label for="box">
+                        <span>Nao</span>
+                        <input type="radio" name="box" id="nao"><br>
+                        <span>Sim</span>
+                        <input type="radio" name="box" id="sim">
+                    </label><br><br>
+                     <input type="number" placeholder="contacto" id="contacto"><br>
+                    <textarea  id="descricao" aria-placeholder="Descreva oque aconteceu..." id="descricao"
+                        required> </textarea><br><br><br>
+                   
+                    <button type="submit">Enviar</button>
+                </form>
+
+                <div class="card">
+                    <img src="Imagens/341033.jpg" alt="">
+                    <p>Pela lei e ordem <br>a sua segurança e a nossa <br> missao</p>
+                </div>
+
+
+
+
+            </div>
+
+
+        </main>
+        <!--Rodape-->
+        <footer class="perna">
+            &copy;2025 Governo de Moçambique
+        </footer>
+    </div>
+
+
+    <script src="JS/denunciaPP.js"></script>
+</body>
+
+</html>

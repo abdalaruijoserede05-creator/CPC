@@ -1,0 +1,198 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+.principal {
+    display: grid;
+    grid-template-areas: "cabeca cabeca cabeca"
+        "corpo corpo corpo"
+        "perna perna perna ";
+
+    grid-template-columns: 100px 1fr 10px;
+    grid-template-rows: 80px 2fr 50px;
+
+
+}
+
+.cabeca {
+    grid-area: cabeca;
+    background-color: rgb(7, 7, 121);
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.cabeca button {
+    border: solid white;
+    background-color: rgb(7, 7, 121);
+    border-radius: 4px;
+    padding: 5px;
+}
+
+.cabeca a {
+    text-decoration: none;
+    color: white;
+}
+
+.corpo {
+
+    grid-area: corpo;
+    width: auto;
+    background-color: white;
+
+
+}
+
+.dados {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+
+}
+
+.dados img {
+    width: 70px;
+    border-radius: 10px;
+}
+
+.dados h1 {
+    font-size: 20px;
+}
+
+.dados2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: rgb(7, 7, 121);
+}
+
+.corpo input {
+    width: 48%;
+    height: 40px;
+    border-radius: 5px;
+
+}
+
+.campos {
+    border-radius: 10px;
+
+}
+
+input:focus:invalid {
+    border: 2px solid red;
+}
+
+form {
+    min-height: 10px;
+    max-width: 1500px;
+    margin-left: 50px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+
+
+}
+
+form ::placeholder {
+    padding: 20px;
+}
+
+.rede {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rede button {
+    background-color: rgb(7, 7, 121);
+    color: white;
+
+
+
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+
+
+.corpo button a {
+
+    color: white;
+    text-decoration: none;
+}
+
+.corpo button a:hover {
+    color: green;
+    cursor: pointer;
+    text-align: center;
+}
+
+h3 {
+    margin-top: 5px;
+}
+
+.linha {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 50px;
+}
+
+.linha a {
+    text-decoration: none;
+    color: rgb(7, 7, 121);
+}
+
+.principal3 {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    height: 100vh;
+    display: none;
+}
+
+#efeito {
+
+    animation: desfocar 1s infinite alternate;
+}
+
+@keyframes desfocar {
+    from {
+        filter: blur(0px);
+        opacity: 1;
+    }
+
+    to {
+        filter: blur(5px);
+        opacity: 0.6;
+    }
+
+}
+
+.perna {
+    background-color: rgb(7, 7, 121);
+    grid-area: perna;
+    padding: 15px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    height: 80px;
+
+}

@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.principal {
+    display: grid;
+    grid-template-areas: "cabeca cabeca cabeca"
+        "corpo corpo corpo"
+        "perna perna perna ";
+
+    grid-template-columns: 100px 1fr 10px;
+    grid-template-rows: 80px 2fr 50px;
+
+
+}
+
+/*Cabeçalho*/
+
+.cabeca {
+    grid-area: cabeca;
+    
+    background-color: rgb(7, 7, 121);
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+.cabeca a {
+    text-decoration: none;
+    color: white;
+
+}
+
+.menu a {
+    padding: 10px;
+
+}
+
+.menu a:hover {
+    background: rgba(155, 152, 152, 0.103);
+}
+
+.dados {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 10px;
+}
+
+.dados img {
+    width: 70px;
+    border-radius: 10px;
+}
+
+.dados h1 {
+    font-size: 20px;
+}
+
+.corpo {
+    grid-area: corpo;
+    letter-spacing: 1px;
+}
+
+.us {
+
+    background-image: url(../Imagens/341035.jpg);
+    background-repeat: no-repeat;
+    background-position: right;
+    color: rgb(7, 7, 121);
+    padding: 50px;
+    border-radius: 10px;
+   
+
+}
+.us p{
+    color: black;
+}
+.us ul{
+    color: black;
+}
+
+ul {
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+.perna {
+    grid-area: perna;
+    background-color: rgb(7, 7, 121);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

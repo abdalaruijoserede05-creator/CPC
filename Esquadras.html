@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delegacias Mais Próximas</title>
+    <link rel="stylesheet" href="CSS/Esquadras.css">
+</head>
+
+<body>
+    <div class="principal">
+        <!--Cabeçalho-->
+        <header class="cabeca">
+
+            <div class="dados">
+                <img src="Imagens/341035.jpg" alt="">
+                <h1>Policia <br>
+                    <p>24h Protegendo a comunidade</p>
+                </h1>
+
+            </div>
+            <div class="menu">
+                <nav>
+                    <a href="index_inicial.html">Inicio</a>
+                    <a href="Pagina_de_denuncia.html">Denuncia</a>
+                    <a href="Pedido de PP.html">Pedido de posto policial</a>
+                    <a href="Pedido_patrulha.html">Pedido de Patrulha</a>
+                    <a href="Sobre_nos.html">Sobre Nos</a>
+                    <a href="Pagina_de_login.html">Sair</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="container">
+
+            <div class="pesquisa">
+                <input type="text" placeholder="Digite seu bairro ou localização">
+                <button>Buscar</button>
+            </div>
+
+            <h2> Esquadras próximas de você</h2>
+
+            <div class="cards-container" id="cardsContainer">
+
+            </div>
+
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps?q=Nampula,Mozambique&output=embed" width="100%" height="100%"
+                    style="border:0" allowfullscreen=""></iframe>
+            </div>
+        </main>
+
+
+    </div>
+
+
+
+
+
+
+    <!--Rodape-->
+    <footer class="perna">
+        &copy;2025 Governo de Moçambique
+    </footer>
+    </div>
+
+    <script src="JS/Esquadras.js"></script>
+</body>
+
+</html>

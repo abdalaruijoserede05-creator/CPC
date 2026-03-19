@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.principal {
+    display: grid;
+    grid-template-areas: "cabeca cabeca cabeca"
+        "corpo corpo corpo"
+        "perna perna perna ";
+
+    grid-template-columns: 100px 1fr 10px;
+    grid-template-rows: 80px 2fr 50px;
+
+
+}
+
+/*Cabeçalho*/
+
+.cabeca {
+
+    grid-area: cabeca;
+    background-color: rgb(7, 7, 121);
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+   
+}
+
+
+.cabeca a {
+    text-decoration: none;
+    color: white;
+    transition: transform 0.2s;
+
+}
+
+.menu a {
+    padding: 10px;
+
+
+}
+
+.menu a:hover {
+    background: rgba(255, 254, 254, 0.282);
+    border-radius: 4px;
+    transform: scale(1.03);
+
+}
+
+.dados {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 10px;
+}
+
+.dados img {
+    width: 70px;
+    border-radius: 10px;
+}
+
+.dados h1 {
+    font-size: 20px;
+}
+
+/*Conteudo*/
+
+.corpo {
+    grid-area: corpo;
+    background-color: white;
+margin-top: 30px;
+}
+
+
+.corpo1 {
+    text-align: center;
+    color: rgb(7, 7, 121);
+}
+
+.cards {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    flex-direction: row;
+
+
+}
+
+.cards :hover {
+    transform: scale(0.01);
+    transform: translateY(-8px);
+    background-color: rgb(1, 1, 200);
+    color: white;
+
+}
+
+
+.card {
+    margin-top: 20px;
+    margin-bottom: 50px;
+    background-color: whitesmoke;
+    border-radius: 12px;
+    padding: 30px;
+    text-decoration: none;
+    text-align: center;
+    color: #333;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+    height: 100%;
+    transition: transform 0.2s;
+}
+#denuncia{
+    background-color:  rgb(1, 1, 200);
+    color: white;
+    height: 200px;
+}
+
+.card img {
+    width: 50px;
+}
+
+
+.seccao h3 {
+    margin-left: 20px;
+    margin-top: 70px;
+}
+
+.tabela {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.principal table {
+    margin-top: 20px;
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+    margin: 20px;
+    margin-bottom: 100px;
+
+}
+
+th,
+td {
+    padding: 20px 16px;
+    text-align: left;
+    font-size: 14px;
+
+}
+
+th {
+    color: black;
+}
+
+/*Rodape*/
+
+.perna {
+    grid-area: perna;
+    background-color: rgb(7, 7, 121);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 60px;
+}

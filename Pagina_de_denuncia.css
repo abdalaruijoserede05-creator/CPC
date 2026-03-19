@@ -1,0 +1,168 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.principal {
+    display: grid;
+    grid-template-areas: "cabeca cabeca cabeca"
+        "corpo corpo corpo";
+
+    grid-template-columns: 100px 1fr 10px;
+    grid-template-rows: 80px 2fr 50px;
+
+
+}
+
+/*Cabeçalho*/
+.cabeca {
+    grid-area: cabeca;
+    background-color: rgb(7, 7, 121);
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.dados {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 10px;
+}
+.dados img{
+    width: 70px;
+    border-radius: 10px;
+}
+.dados h1{
+    font-size: 20px;
+}
+.corpo {
+
+    grid-area: corpo;
+    width: auto;
+    background-color: white;
+    
+
+}
+.cards {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    width: 100%;
+}
+
+/*Conteudo*/
+.corpo {
+    grid-area: corpo;
+  background-color: white;
+   
+}
+
+.corpo1 {
+    margin-top: 50px;
+    text-align: center;
+    color: rgb(7, 7, 121);
+}
+
+.cards{
+    margin-top: 20px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+.cards a{
+    text-decoration: none;
+    color: white;
+}
+
+
+.card{
+    margin: 30px;
+
+    padding: 25px;
+    border-radius: 12px;
+    color: white;
+    box-shadow: rgba(0,0, 0, 0.15);
+    transition:  0.3s ease;
+
+}
+.card :hover{
+    transform: translateY(-5px);
+}
+.card h4{
+    background-color: rgb(7, 7, 121);
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 10px;
+    color: white;
+}
+.card p{
+    text-align: center;
+    margin-bottom: 20px;
+    line-height: 1.5;
+    color: black;
+}   
+.card button{
+    height: 40px;
+    width: 200px;
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+}
+#t2{
+    background-color: rgb(161, 161, 3);
+    color: white;
+}
+#t3{
+    background-color: green;
+    color: white;
+}
+#b3{
+    background-color: green;
+}
+#b2{
+    background-color: rgb(161, 161, 3);
+}
+#b1{
+    background-color: rgb(7, 7, 121);
+}
+.cabeca a {
+    text-decoration: none;
+    color: white;
+
+}
+
+.menu a {
+    padding: 10px;
+
+}
+
+.menu a:hover {
+    background: rgba(155, 152, 152, 0.103);
+}
+
+
+.txt{
+    font-size: 20px;
+    text-align: center;
+   
+    padding: 15px;
+    color: black;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.txt img{
+ width: 20px;
+}

@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.principal {
+    display: grid;
+    grid-template-areas: "cabeca cabeca cabeca"
+        "corpo corpo corpo"
+        "perna perna perna ";
+
+    grid-template-columns: 100px 1fr 10px;
+    grid-template-rows: 80px 2fr 50px;
+
+
+}
+
+
+/*Cabeçalho*/
+.cabeca {
+    grid-area: cabeca;
+    background-color: #0B2C5D;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.cabeca a {
+    text-decoration: none;
+    color: white;
+
+}
+
+.menu a {
+    padding: 10px;
+
+}
+
+.menu a:hover {
+    background: rgba(155, 152, 152, 0.103);
+}
+
+.dados {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.dados img {
+    width: 70px;
+    border-radius: 10px;
+}
+
+.dados h1 {
+    font-size: 20px;
+}
+
+.corpo {
+    grid-area: corpo;
+
+}
+
+#listaDenuncias {
+    height: 550px;
+    overflow-wrap: break-word;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    letter-spacing: 1px;
+    background: rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    overflow: auto;
+    scroll-behavior: smooth;
+    line-height: 1.5;
+}
+
+main h1 {
+    margin-top: 10px;
+    margin-left: 50px;
+    color: rgb(19, 19, 224);
+}
+
+
+
+/*Rodape*/
+.perna {
+    grid-area: perna;
+    padding: 30px;
+    background-color: #0B2C5D;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}

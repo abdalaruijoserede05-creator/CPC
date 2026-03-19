@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Denuncia(PM)</title>
+    <link rel="stylesheet" href="CSS/Denuncia_PM.css">
+</head>
+
+<body>
+    <div class="principal">
+        <!--Cabeçalho-->
+        <header class="cabeca">
+
+            <div class="dados">
+                <img src="Imagens/341035.jpg" alt="">
+                <h1>Policia <br>
+                    <p>24h Protegendo a comunidade</p>
+                </h1>
+
+            </div>
+            <div class="menu">
+                <nav>
+                    <a href="index_inicial.html">Inicio</a>
+                    <a href="Pagina_de_denuncia.html">Denuncia</a>
+                    <a href="Pedido de PP.html">Pedido de posto policial</a>
+                    <a href="Pedido_patrulha.html">Pedido de Patrulha</a>
+                    <a href="Sobre_nos.html">Sobre Nos</a>
+                    <a href="Pagina_de_login.html">Sair</a>
+                </nav>
+            </div>
+        </header>
+        <!--Conteudo-->
+        <main class="corpo">
+            <div class="formulario">
+
+
+                <form>
+                    <h3>Denuncia(PM)</h3> <br><br>
+                    <select class="abu" nome="abu" id="tipo">
+                        <option value="selecione">selecione</option>
+                        <option value="Vandalismo">violencia domestica</option>
+                        <option value="Desordem publica">Vandalismo"</option>
+                        <option value="Pequenos furtos">Desordem publica</option>
+                        <option value="problemas de ruido">problemas de ruido</option>
+                        <option value="Comercio informal">Comercio informal</option>
+                        <option value="infraçoes menores de transito">infraçoes menores de transito</option>
+                        <option value="outro">Outro</option><br>
+                    </select>
+                    <br><br>
+
+                    <label for="box"><span>Denunciar de forma anonima</span><br>
+                        <span>Nao</span>
+                        <input type="radio" name="box" id="nao"><br>
+                        <span>Sim</span>
+                        <input type="radio" name="box" id="sim">
+                    </label><br><br>
+                    <input type="number" placeholder="contacto" id="contacto"><br>
+                    <textarea id="descricao" placeholder="Descreva oque aconteceu..." id="descricao"
+                        required> </textarea><br><br><br>
+
+                    <button type="submit">Enviar</button>
+                </form>
+
+                <div class="card">
+                    <img src="Imagens/341030.jpg" alt="">
+                    <p>Cuidando a Cidade <br> e protegendo o cidadao</p>
+                </div>
+
+
+
+
+            </div>
+
+
+        </main>
+        <!--Rodape-->
+        <footer class="perna">
+            &copy;2025 Governo de Moçambique
+        </footer>
+    </div>
+
+
+    <script src="JS/denunciaPM.js"></script>
+
+</body>
+
+</html>

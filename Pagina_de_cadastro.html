@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina de Cadastro</title>
+    <link rel="stylesheet" href="CSS/Pagina_de_cadastro.css">
+</head>
+
+<body>
+    <div class="principal">
+        <!--Cabeçalho-->
+        <header class="cabeca">
+            <div class="dados">
+                <img src="Imagens/341035.jpg" alt="">
+                <h1>Policia <br>
+                    <p>24h Protegendo a comunidade</p>
+                </h1>
+
+            </div>
+            <button><a href="Pagina_de_login.html">Votar para o login</a></button>
+        </header>
+        <!--Conteudo-->
+        <main class="corpo">
+            <div class="dados2">
+                <h3>Criar a sua conta</h3><br>
+                <p>Preencha os seguintes campos abaixo para si cadastrar</p><br>
+                <p>Dados Pessoais</p>
+            </div>
+            <div class="campos">
+                <form id="formCadastro">
+                    <input type="text" placeholder="Nome Completo" id="nome" required>
+                    <input type="text" name="document" placeholder="Numero de BI/Documento" id="bi" required>
+                    <input type="date" name="date" placeholder="Data de Nascimento" id="nasc" required>
+                    <input type="text" name="endereco" placeholder="Endereço" id="endereco" required>
+                    <input type="number" name="number" placeholder="Telefone" id="tel" required>
+                    <input type="email" name="email" placeholder="Email" id="email" required>
+                    <input type="password" name="password" placeholder="Senha" id="senha" required>
+                    <input type="password" n ame="password" placeholder="Confirmar Senha" id="cSenha" required>
+                    <div class="rede"><button type="submit" id="btnIN">Cadastrar-se</a></button></div>
+                </form>
+
+                <Div class="linha">
+
+                    <p> Ja tens uma conta? <span><a href="Pagina_de_login.html">Entrar.</a></span></p>
+
+                </DIv>
+
+            </div>
+
+            <div class="principal3"> <img src="Imagens/341035.jpg" alt="" id="efeito"> </div>
+
+        </main>
+        <!--Rodape-->
+        <footer class="perna">
+            &copy;2025 Governo de Moçambique
+        </footer>
+    </div>
+
+    <script src="JS/Pagina_de_cadastro.js"></script>
+
+</body>
+
+</html>
